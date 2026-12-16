@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Start with the question",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Probability and graph vocabulary",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Factoring a distribution with arrows",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Factoring with undirected links",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Choosing conditional probability models",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Reusable graph patterns",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Gaussian graphical structure",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Sufficient statistics and approximation",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Exact marginal inference by elimination",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Reusable exact queries on trees of cliques",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11. Approximation by messages and constrained distributions",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "12. Sampling discrete graphical models",
+    "file": "docs/12.md"
+  },
+  {
+    "title": "13. Joint and partial assignment optimization",
+    "file": "docs/13.md"
+  },
+  {
+    "title": "14. Inference with numeric and categorical states",
+    "file": "docs/14.md"
+  },
+  {
+    "title": "15. Tracking evolving latent states",
+    "file": "docs/15.md"
+  },
+  {
+    "title": "16. Learning models from observations",
+    "file": "docs/16.md"
+  },
+  {
+    "title": "17. Estimating parameters with a known graph",
+    "file": "docs/17.md"
+  },
+  {
+    "title": "18. Learning the network itself",
+    "file": "docs/18.md"
+  },
+  {
+    "title": "19. Learning from incomplete records",
+    "file": "docs/19.md"
+  },
+  {
+    "title": "20. Fitting undirected graphical models",
+    "file": "docs/20.md"
+  },
+  {
+    "title": "21. From association to manipulation",
+    "file": "docs/21.md"
+  },
+  {
+    "title": "22. Preferences when outcomes are uncertain",
+    "file": "docs/22.md"
+  },
+  {
+    "title": "23. Decisions with structure and information",
+    "file": "docs/23.md"
+  },
+  {
+    "title": "24. Putting model, computation, and decision together",
+    "file": "docs/24.md"
+  },
+  {
+    "title": "A. Tools for reasoning about models",
+    "file": "docs/app-a.md"
+  }
+]
